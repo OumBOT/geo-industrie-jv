@@ -1,0 +1,40 @@
+[
+ {
+  "decennie": 1960,
+  "Asie": 2
+ },
+ {
+  "decennie": 1970,
+  "Asie": 2
+ },
+ {
+  "decennie": 1980,
+  "Amérique du Nord": 4,
+  "Europe": 5,
+  "Asie": 5
+ },
+ {
+  "decennie": 1990,
+  "Amérique du Nord": 20,
+  "Europe": 14,
+  "Asie": 3
+ },
+ {
+  "decennie": 2000,
+  "Amérique du Nord": 13,
+  "Europe": 18,
+  "Asie": 6,
+  "Autres": 3
+ },
+ {
+  "decennie": 2010,
+  "Amérique du Nord": 2,
+  "Europe": 7,
+  "Autres": 6,
+  "Asie": 6
+ },
+ {
+  "decennie": 2020,
+  "Asie": 1
+ }
+]

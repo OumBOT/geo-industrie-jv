@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Géographie mondiale des studios de jeu vidéo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/maplibre-gl.min.css" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/maplibre-gl.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.4/chart.umd.min.js"></script>
+<style>
+  :root {
+    --ink: #0f1417; --panel: rgba(20,27,32,0.9); --line: rgba(232,230,225,0.10);
+    --paper: #e8e6e1; --muted: #8d99a0; --hydro: #6ca7c7;
+    --eu: #6ca7c7; --na: #d98c5f; --asie: #b86ec4; --autres: #8aa86f;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { height:100%; background:var(--ink); color:var(--paper);
+    font-family:'Archivo',system-ui,sans-serif; overflow:hidden; }
+  #map { position:absolute; inset:0; }
+
+  header { position:absolute; top:0; left:0; right:0; z-index:10;
+    display:flex; align-items:center; gap:20px; padding:14px 22px;
+    background:linear-gradient(to bottom, rgba(15,20,23,0.92), rgba(15,20,23,0));
+    pointer-events:none; }
+  header > * { pointer-events:auto; }
+  .brand h1 { font-family:'Instrument Serif',serif; font-weight:400; font-size:23px; }
+  .brand span { font-size:10.5px; color:var(--muted); text-transform:uppercase;
+    letter-spacing:1.4px; }
+
+  .regions { display:flex; gap:6px; margin-left:auto; }
+  .regions button { font:500 12px 'Archivo'; color:var(--muted);
+    background:var(--panel); border:1px solid var(--line); border-radius:999px;
+    padding:7px 14px; cursor:pointer; backdrop-filter:blur(8px);
+    display:flex; align-items:center; gap:7px; transition:all .15s; }
+  .regions button .dot { width:8px; height:8px; border-radius:50%; }
+  .regions button:hover { color:var(--paper); }
+  .regions button.off { opacity:0.35; }
+
+  .card { background:var(--panel); border:1px solid var(--line);
+    border-radius:16px; padding:15px 17px; backdrop-filter:blur(12px); }
+  .card h2 { font-size:11px; font-weight:600; color:var(--muted);
+    text-transform:uppercase; letter-spacing:1.4px; margin-bottom:11px; }
+
+  /* classement des villes */
+  #ranking { position:absolute; top:72px; right:22px; bottom:170px; z-index:9;
+    width:268px; overflow-y:auto; scrollbar-width:thin; }
+  .city { display:grid; grid-template-columns:22px 1fr auto; gap:8px;
+    align-items:center; padding:6px 4px; border-radius:8px; cursor:pointer;
+    font-size:13px; }
+  .city:hover { background:rgba(108,167,199,0.12); }
+  .city .rank { color:var(--muted); font-size:11px;
+    font-variant-numeric:tabular-nums; }
+  .city .bar { position:relative; }
+  .city .bar i { display:block; height:3px; border-radius:2px;
+    background:var(--hydro); margin-top:4px; }
+  .city small { display:block; color:var(--muted); font-size:10.5px; }
+  .city b { font-variant-numeric:tabular-nums; font-weight:600; }
+
+  /* timeline */
+  #timelinePanel { position:absolute; left:22px; right:312px; bottom:22px;
+    z-index:9; height:135px; }
+  #timelinePanel canvas { height:88px !important; }
+
+  /* KPIs */
+  #kpis { position:absolute; top:72px; left:22px; z-index:9; width:215px;
+    display:flex; flex-direction:column; gap:10px; }
+  .kpi b { display:block; font-size:21px; font-weight:600;
+    font-variant-numeric:tabular-nums; }
+  .kpi span { font-size:11px; color:var(--muted); }
+
+  .maplibregl-popup-content { background:var(--panel)!important;
+    color:var(--paper)!important; border:1px solid var(--line);
+    border-radius:10px!important; font:500 12px 'Archivo'!important;
+    padding:9px 13px!important; }
+  .maplibregl-popup-tip { display:none; }
+  .pop-title { font-weight:600; margin-bottom:2px; }
+  .pop-sub { color:var(--muted); font-weight:400; }
+
+  footer { position:absolute; bottom:6px; right:26px; z-index:8;
+    font-size:10px; color:var(--muted); }
+  footer a { color:var(--muted); }
+
+  @media (max-width:900px) {
+    #ranking { display:none; }
+    #timelinePanel { right:22px; }
+    #kpis { width:160px; }
+    .regions span.lbl { display:none; }
+  }
+</style>
+</head>
+<body>
+
+<div id="map" role="application" aria-label="Carte mondiale des studios de jeu vidéo"></div>
+
+<header>
+  <div class="brand">
+    <h1>Géographie mondiale des studios de jeu vidéo</h1>
+    <span>Analyse spatiale d'une industrie créative · données IGDB × Wikidata</span>
+  </div>
+  <nav class="regions" id="regions" aria-label="Filtrer par région"></nav>
+</header>
+
+<div id="kpis">
+  <div class="card" id="kpiCards"></div>
+</div>
+
+<div id="ranking" class="card">
+  <h2>Villes — cliquer pour zoomer</h2>
+  <div id="cityList"></div>
+</div>
+
+<div id="timelinePanel" class="card">
+  <h2>Créations de studios par décennie et région</h2>
+  <canvas id="timeline"></canvas>
+</div>
+
+<footer>
+  Fond © <a href="https://carto.com/attributions" target="_blank">CARTO</a> ·
+  © <a href="https://www.openstreetmap.org/copyright" target="_blank">OSM</a> ·
+  Données IGDB / Wikidata · Oumar Franck Surena
+</footer>
+
+<script>
+const REGION_COLORS = {
+  "Europe": "#6ca7c7", "Amérique du Nord": "#d98c5f",
+  "Asie": "#b86ec4", "Autres": "#8aa86f",
+};
+let actives = new Set(Object.keys(REGION_COLORS));
+let studios = [], villes = [], timeline = [];
+let map, tlChart;
+
+const fmt = n => (n ?? 0).toLocaleString("fr-FR");
+
+/* ---------- carte ---------- */
+map = new maplibregl.Map({
+  container: "map",
+  style: {
+    version: 8,
+    sources: { carto: { type: "raster",
+      tiles: ["https://a.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}@2x.png",
+              "https://b.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}@2x.png"],
+      tileSize: 256, attribution: "© CARTO © OpenStreetMap contributors" } },
+    layers: [{ id: "base", type: "raster", source: "carto" }]
+  },
+  center: [10, 32], zoom: 1.7, minZoom: 1, maxZoom: 12, attributionControl: false
+});
+map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
+
+map.on("load", async () => {
+  const geo = await fetch("data/studios.geojson").then(r => r.json());
+  studios = geo.features.map(f => f.properties);
+  villes  = await fetch("data/villes.json").then(r => r.json());
+  timeline = await fetch("data/timeline.json").then(r => r.json());
+
+  map.addSource("studios", { type: "geojson", data: geo,
+    cluster: true, clusterRadius: 42, clusterMaxZoom: 9 });
+
+  // agrégats : cercles dimensionnés par effectif
+  map.addLayer({ id: "clusters", type: "circle", source: "studios",
+    filter: ["has", "point_count"],
+    paint: {
+      "circle-color": "rgba(108,167,199,0.28)",
+      "circle-stroke-color": "#6ca7c7", "circle-stroke-width": 1.4,
+      "circle-radius": ["interpolate", ["linear"], ["get", "point_count"],
+        2, 13, 10, 22, 30, 34, 80, 46]
+    }});
+  map.addLayer({ id: "cluster-count", type: "symbol", source: "studios",
+    filter: ["has", "point_count"],
+    layout: { "text-field": "{point_count}", "text-size": 12,
+      "text-font": ["Open Sans Regular"] },
+    paint: { "text-color": "#e8e6e1" }});
+
+  // studios isolés : couleur par région
+  map.addLayer({ id: "points", type: "circle", source: "studios",
+    filter: ["!", ["has", "point_count"]],
+    paint: {
+      "circle-color": ["match", ["get", "region"],
+        "Europe", REGION_COLORS["Europe"],
+        "Amérique du Nord", REGION_COLORS["Amérique du Nord"],
+        "Asie", REGION_COLORS["Asie"], REGION_COLORS["Autres"]],
+      "circle-radius": 5.5, "circle-opacity": 0.9,
+      "circle-stroke-color": "rgba(15,20,23,0.8)", "circle-stroke-width": 1.2
+    }});
+
+  const popup = new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 10 });
+  map.on("mousemove", "points", e => {
+    const p = e.features[0].properties;
+    map.getCanvas().style.cursor = "pointer";
+    popup.setLngLat(e.lngLat).setHTML(
+      `<div class="pop-title">${p.nom}</div>
+       <div class="pop-sub">${p.ville || "—"} · ${p.pays || "—"}
+       ${p.creation ? " · fondé en " + p.creation : ""}</div>`).addTo(map);
+  });
+  map.on("mouseleave", "points", () => {
+    map.getCanvas().style.cursor = ""; popup.remove(); });
+  map.on("click", "clusters", e => {
+    const f = map.queryRenderedFeatures(e.point, { layers: ["clusters"] })[0];
+    map.getSource("studios").getClusterExpansionZoom(
+      f.properties.cluster_id).then(z =>
+        map.easeTo({ center: f.geometry.coordinates, zoom: z + 0.4 }));
+  });
+
+  buildRegions();
+  renderKpis();
+  renderRanking();
+  renderTimeline();
+});
+
+/* ---------- filtre régional ---------- */
+function buildRegions() {
+  const nav = document.getElementById("regions");
+  nav.innerHTML = Object.entries(REGION_COLORS).map(([r, c]) =>
+    `<button data-r="${r}">
+       <span class="dot" style="background:${c}"></span>
+       <span class="lbl">${r}</span></button>`).join("");
+  nav.querySelectorAll("button").forEach(b => b.onclick = () => {
+    const r = b.dataset.r;
+    actives.has(r) && actives.size > 1 ? actives.delete(r) : actives.add(r);
+    nav.querySelectorAll("button").forEach(x =>
+      x.classList.toggle("off", !actives.has(x.dataset.r)));
+    applyRegionFilter();
+  });
+}
+
+function applyRegionFilter() {
+  const list = [...actives];
+  // re-source : le clustering doit être recalculé sur le sous-ensemble
+  fetch("data/studios.geojson").then(r => r.json()).then(geo => {
+    geo.features = geo.features.filter(f => actives.has(f.properties.region));
+    map.getSource("studios").setData(geo);
+  });
+  renderKpis(); renderRanking(); renderTimeline();
+}
+
+const activeStudios = () => studios.filter(s => actives.has(s.region));
+
+/* ---------- KPIs ---------- */
+function renderKpis() {
+  const act = activeStudios();
+  const pays = new Set(act.map(s => s.pays).filter(Boolean));
+  const vl = new Set(act.map(s => s.ville).filter(Boolean));
+  document.getElementById("kpiCards").innerHTML = `
+    <h2>Vue d'ensemble</h2>
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <div class="kpi"><b>${fmt(act.length)}</b><span>studios géolocalisés</span></div>
+      <div class="kpi"><b>${fmt(pays.size)}</b><span>pays</span></div>
+      <div class="kpi"><b>${fmt(vl.size)}</b><span>villes</span></div>
+    </div>`;
+}
+
+/* ---------- classement des villes ---------- */
+function renderRanking() {
+  const counts = {};
+  activeStudios().forEach(s => {
+    if (!s.ville) return;
+    counts[s.ville] = counts[s.ville] || { n: 0, pays: s.pays };
+    counts[s.ville].n++;
+  });
+  const rows = Object.entries(counts)
+    .sort((a, b) => b[1].n - a[1].n).slice(0, 25);
+  const max = rows.length ? rows[0][1].n : 1;
+  document.getElementById("cityList").innerHTML = rows.map(([v, d], i) => `
+    <div class="city" data-ville="${v}">
+      <span class="rank">${String(i + 1).padStart(2, "0")}</span>
+      <span class="bar">${v}<small>${d.pays || ""}</small>
+        <i style="width:${Math.round(100 * d.n / max)}%"></i></span>
+      <b>${d.n}</b>
+    </div>`).join("");
+  document.querySelectorAll(".city").forEach(el => el.onclick = () => {
+    const s = activeStudios().find(x => x.ville === el.dataset.ville);
+    const f = mapSourceFeature(s);
+    if (f) map.flyTo({ center: f, zoom: 9.5 });
+  });
+}
+
+function mapSourceFeature(s) {
+  if (!s) return null;
+  const src = map.getSource("studios")._data.features
+    .find(f => f.properties.ville === s.ville);
+  return src ? src.geometry.coordinates : null;
+}
+
+/* ---------- timeline ---------- */
+Chart.defaults.color = "#8d99a0";
+Chart.defaults.font = { family: "Archivo", size: 10.5 };
+
+function renderTimeline() {
+  const regions = [...actives];
+  const labels = timeline.map(t => t.decennie);
+  const datasets = regions.map(r => ({
+    label: r,
+    data: timeline.map(t => t[r] || 0),
+    backgroundColor: REGION_COLORS[r],
+    borderRadius: 2, stack: "s",
+  }));
+  if (tlChart) tlChart.destroy();
+  tlChart = new Chart(document.getElementById("timeline"), {
+    type: "bar",
+    data: { labels, datasets },
+    options: {
+      maintainAspectRatio: false,
+      plugins: { legend: { display: false },
+        tooltip: { callbacks: {
+          title: items => `Années ${items[0].label}`,
+          label: item => ` ${item.dataset.label} : ${item.raw} studios` } } },
+      scales: {
+        x: { grid: { display: false }, stacked: true },
+        y: { grid: { color: "rgba(232,230,225,0.06)" }, stacked: true } }
+    }
+  });
+}
+</script>
+</body>
+</html>

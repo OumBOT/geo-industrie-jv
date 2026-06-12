@@ -1,0 +1,242 @@
+[
+ {
+  "ville": "Los Angeles",
+  "studios": 7,
+  "pays": "États-Unis",
+  "region": "Amérique du Nord"
+ },
+ {
+  "ville": "Seattle",
+  "studios": 7,
+  "pays": "États-Unis",
+  "region": "Amérique du Nord"
+ },
+ {
+  "ville": "Tokyo",
+  "studios": 7,
+  "pays": "Japon",
+  "region": "Asie"
+ },
+ {
+  "ville": "Séoul",
+  "studios": 6,
+  "pays": "Corée du Sud",
+  "region": "Asie"
+ },
+ {
+  "ville": "San Francisco",
+  "studios": 5,
+  "pays": "États-Unis",
+  "region": "Amérique du Nord"
+ },
+ {
+  "ville": "Paris",
+  "studios": 5,
+  "pays": "France",
+  "region": "Europe"
+ },
+ {
+  "ville": "Stockholm",
+  "studios": 5,
+  "pays": "Suède",
+  "region": "Europe"
+ },
+ {
+  "ville": "Montréal",
+  "studios": 4,
+  "pays": "Canada",
+  "region": "Amérique du Nord"
+ },
+ {
+  "ville": "Varsovie",
+  "studios": 4,
+  "pays": "Pologne",
+  "region": "Europe"
+ },
+ {
+  "ville": "Helsinki",
+  "studios": 4,
+  "pays": "Finlande",
+  "region": "Europe"
+ },
+ {
+  "ville": "Vancouver",
+  "studios": 2,
+  "pays": "Canada",
+  "region": "Amérique du Nord"
+ },
+ {
+  "ville": "Irvine",
+  "studios": 2,
+  "pays": "États-Unis",
+  "region": "Amérique du Nord"
+ },
+ {
+  "ville": "Dallas",
+  "studios": 2,
+  "pays": "États-Unis",
+  "region": "Amérique du Nord"
+ },
+ {
+  "ville": "Austin",
+  "studios": 2,
+  "pays": "États-Unis",
+  "region": "Amérique du Nord"
+ },
+ {
+  "ville": "New York",
+  "studios": 2,
+  "pays": "États-Unis",
+  "region": "Amérique du Nord"
+ },
+ {
+  "ville": "Londres",
+  "studios": 2,
+  "pays": "Royaume-Uni",
+  "region": "Europe"
+ },
+ {
+  "ville": "Guildford",
+  "studios": 2,
+  "pays": "Royaume-Uni",
+  "region": "Europe"
+ },
+ {
+  "ville": "Copenhague",
+  "studios": 2,
+  "pays": "Danemark",
+  "region": "Europe"
+ },
+ {
+  "ville": "Kiev",
+  "studios": 2,
+  "pays": "Ukraine",
+  "region": "Europe"
+ },
+ {
+  "ville": "Kyoto",
+  "studios": 2,
+  "pays": "Japon",
+  "region": "Asie"
+ },
+ {
+  "ville": "Osaka",
+  "studios": 2,
+  "pays": "Japon",
+  "region": "Asie"
+ },
+ {
+  "ville": "Hangzhou",
+  "studios": 2,
+  "pays": "Chine",
+  "region": "Asie"
+ },
+ {
+  "ville": "Singapour",
+  "studios": 2,
+  "pays": "Singapour",
+  "region": "Asie"
+ },
+ {
+  "ville": "Melbourne",
+  "studios": 2,
+  "pays": "Australie",
+  "region": "Autres"
+ },
+ {
+  "ville": "Auckland",
+  "studios": 2,
+  "pays": "Nouvelle-Zélande",
+  "region": "Autres"
+ },
+ {
+  "ville": "Québec",
+  "studios": 1,
+  "pays": "Canada",
+  "region": "Amérique du Nord"
+ },
+ {
+  "ville": "Edmonton",
+  "studios": 1,
+  "pays": "Canada",
+  "region": "Amérique du Nord"
+ },
+ {
+  "ville": "Washington",
+  "studios": 1,
+  "pays": "États-Unis",
+  "region": "Amérique du Nord"
+ },
+ {
+  "ville": "Baltimore",
+  "studios": 1,
+  "pays": "États-Unis",
+  "region": "Amérique du Nord"
+ },
+ {
+  "ville": "Raleigh",
+  "studios": 1,
+  "pays": "États-Unis",
+  "region": "Amérique du Nord"
+ },
+ {
+  "ville": "Bend",
+  "studios": 1,
+  "pays": "États-Unis",
+  "region": "Amérique du Nord"
+ },
+ {
+  "ville": "Lyon",
+  "studios": 1,
+  "pays": "France",
+  "region": "Europe"
+ },
+ {
+  "ville": "Bordeaux",
+  "studios": 1,
+  "pays": "France",
+  "region": "Europe"
+ },
+ {
+  "ville": "Édimbourg",
+  "studios": 1,
+  "pays": "Royaume-Uni",
+  "region": "Europe"
+ },
+ {
+  "ville": "Twycross",
+  "studios": 1,
+  "pays": "Royaume-Uni",
+  "region": "Europe"
+ },
+ {
+  "ville": "Horsham",
+  "studios": 1,
+  "pays": "Royaume-Uni",
+  "region": "Europe"
+ },
+ {
+  "ville": "Southam",
+  "studios": 1,
+  "pays": "Royaume-Uni",
+  "region": "Europe"
+ },
+ {
+  "ville": "Leamington Spa",
+  "studios": 1,
+  "pays": "Royaume-Uni",
+  "region": "Europe"
+ },
+ {
+  "ville": "Cambridge",
+  "studios": 1,
+  "pays": "Royaume-Uni",
+  "region": "Europe"
+ },
+ {
+  "ville": "Wrocław",
+  "studios": 1,
+  "pays": "Pologne",
+  "region": "Europe"
+ }
+]

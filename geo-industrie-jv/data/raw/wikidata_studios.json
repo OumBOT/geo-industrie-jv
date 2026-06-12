@@ -1,0 +1,1064 @@
+[
+ {
+  "wikidata": "QSAMPLE0",
+  "nom": "Ubisoft Montréal",
+  "ville": "Montréal",
+  "pays": "Canada",
+  "lat": 45.5089,
+  "lon": -73.5617,
+  "creation": "1997"
+ },
+ {
+  "wikidata": "QSAMPLE1",
+  "nom": "WB Games Montréal",
+  "ville": "Montréal",
+  "pays": "Canada",
+  "lat": 45.5089,
+  "lon": -73.5617,
+  "creation": "2010"
+ },
+ {
+  "wikidata": "QSAMPLE2",
+  "nom": "Eidos-Montréal",
+  "ville": "Montréal",
+  "pays": "Canada",
+  "lat": 45.5089,
+  "lon": -73.5617,
+  "creation": "2007"
+ },
+ {
+  "wikidata": "QSAMPLE3",
+  "nom": "Behaviour Interactive",
+  "ville": "Montréal",
+  "pays": "Canada",
+  "lat": 45.5089,
+  "lon": -73.5617,
+  "creation": "1992"
+ },
+ {
+  "wikidata": "QSAMPLE4",
+  "nom": "Beenox",
+  "ville": "Québec",
+  "pays": "Canada",
+  "lat": 46.8131,
+  "lon": -71.2075,
+  "creation": "2000"
+ },
+ {
+  "wikidata": "QSAMPLE5",
+  "nom": "BioWare",
+  "ville": "Edmonton",
+  "pays": "Canada",
+  "lat": 53.5461,
+  "lon": -113.4938,
+  "creation": "1995"
+ },
+ {
+  "wikidata": "QSAMPLE6",
+  "nom": "Relic Entertainment",
+  "ville": "Vancouver",
+  "pays": "Canada",
+  "lat": 49.2827,
+  "lon": -123.1207,
+  "creation": "1997"
+ },
+ {
+  "wikidata": "QSAMPLE7",
+  "nom": "EA Vancouver",
+  "ville": "Vancouver",
+  "pays": "Canada",
+  "lat": 49.2827,
+  "lon": -123.1207,
+  "creation": "1983"
+ },
+ {
+  "wikidata": "QSAMPLE8",
+  "nom": "Naughty Dog",
+  "ville": "Los Angeles",
+  "pays": "États-Unis",
+  "lat": 34.0522,
+  "lon": -118.2437,
+  "creation": "1984"
+ },
+ {
+  "wikidata": "QSAMPLE9",
+  "nom": "Insomniac Games",
+  "ville": "Los Angeles",
+  "pays": "États-Unis",
+  "lat": 34.0522,
+  "lon": -118.2437,
+  "creation": "1994"
+ },
+ {
+  "wikidata": "QSAMPLE10",
+  "nom": "Riot Games",
+  "ville": "Los Angeles",
+  "pays": "États-Unis",
+  "lat": 34.0522,
+  "lon": -118.2437,
+  "creation": "2006"
+ },
+ {
+  "wikidata": "QSAMPLE11",
+  "nom": "Santa Monica Studio",
+  "ville": "Los Angeles",
+  "pays": "États-Unis",
+  "lat": 34.0195,
+  "lon": -118.4912,
+  "creation": "1999"
+ },
+ {
+  "wikidata": "QSAMPLE12",
+  "nom": "Treyarch",
+  "ville": "Los Angeles",
+  "pays": "États-Unis",
+  "lat": 34.0195,
+  "lon": -118.4912,
+  "creation": "1996"
+ },
+ {
+  "wikidata": "QSAMPLE13",
+  "nom": "Infinity Ward",
+  "ville": "Los Angeles",
+  "pays": "États-Unis",
+  "lat": 34.0522,
+  "lon": -118.2437,
+  "creation": "2002"
+ },
+ {
+  "wikidata": "QSAMPLE14",
+  "nom": "Respawn Entertainment",
+  "ville": "Los Angeles",
+  "pays": "États-Unis",
+  "lat": 34.0522,
+  "lon": -118.2437,
+  "creation": "2010"
+ },
+ {
+  "wikidata": "QSAMPLE15",
+  "nom": "Obsidian Entertainment",
+  "ville": "Irvine",
+  "pays": "États-Unis",
+  "lat": 33.6846,
+  "lon": -117.8265,
+  "creation": "2003"
+ },
+ {
+  "wikidata": "QSAMPLE16",
+  "nom": "Blizzard Entertainment",
+  "ville": "Irvine",
+  "pays": "États-Unis",
+  "lat": 33.6846,
+  "lon": -117.8265,
+  "creation": "1991"
+ },
+ {
+  "wikidata": "QSAMPLE17",
+  "nom": "Sledgehammer Games",
+  "ville": "San Francisco",
+  "pays": "États-Unis",
+  "lat": 37.7749,
+  "lon": -122.4194,
+  "creation": "2009"
+ },
+ {
+  "wikidata": "QSAMPLE18",
+  "nom": "Double Fine",
+  "ville": "San Francisco",
+  "pays": "États-Unis",
+  "lat": 37.7749,
+  "lon": -122.4194,
+  "creation": "2000"
+ },
+ {
+  "wikidata": "QSAMPLE19",
+  "nom": "Sega of America",
+  "ville": "San Francisco",
+  "pays": "États-Unis",
+  "lat": 37.7749,
+  "lon": -122.4194,
+  "creation": "1986"
+ },
+ {
+  "wikidata": "QSAMPLE20",
+  "nom": "Crystal Dynamics",
+  "ville": "San Francisco",
+  "pays": "États-Unis",
+  "lat": 37.563,
+  "lon": -122.3255,
+  "creation": "1992"
+ },
+ {
+  "wikidata": "QSAMPLE21",
+  "nom": "Telltale Games",
+  "ville": "San Francisco",
+  "pays": "États-Unis",
+  "lat": 37.9735,
+  "lon": -122.5311,
+  "creation": "2004"
+ },
+ {
+  "wikidata": "QSAMPLE22",
+  "nom": "Valve",
+  "ville": "Seattle",
+  "pays": "États-Unis",
+  "lat": 47.6062,
+  "lon": -122.3321,
+  "creation": "1996"
+ },
+ {
+  "wikidata": "QSAMPLE23",
+  "nom": "Bungie",
+  "ville": "Seattle",
+  "pays": "États-Unis",
+  "lat": 47.6062,
+  "lon": -122.3321,
+  "creation": "1991"
+ },
+ {
+  "wikidata": "QSAMPLE24",
+  "nom": "343 Industries",
+  "ville": "Seattle",
+  "pays": "États-Unis",
+  "lat": 47.674,
+  "lon": -122.1215,
+  "creation": "2007"
+ },
+ {
+  "wikidata": "QSAMPLE25",
+  "nom": "ArenaNet",
+  "ville": "Seattle",
+  "pays": "États-Unis",
+  "lat": 47.6062,
+  "lon": -122.3321,
+  "creation": "2000"
+ },
+ {
+  "wikidata": "QSAMPLE26",
+  "nom": "Sucker Punch Productions",
+  "ville": "Seattle",
+  "pays": "États-Unis",
+  "lat": 47.674,
+  "lon": -122.1215,
+  "creation": "1997"
+ },
+ {
+  "wikidata": "QSAMPLE27",
+  "nom": "Nintendo of America",
+  "ville": "Seattle",
+  "pays": "États-Unis",
+  "lat": 47.674,
+  "lon": -122.1215,
+  "creation": "1980"
+ },
+ {
+  "wikidata": "QSAMPLE28",
+  "nom": "id Software",
+  "ville": "Dallas",
+  "pays": "États-Unis",
+  "lat": 32.7767,
+  "lon": -96.797,
+  "creation": "1991"
+ },
+ {
+  "wikidata": "QSAMPLE29",
+  "nom": "Gearbox Software",
+  "ville": "Dallas",
+  "pays": "États-Unis",
+  "lat": 33.0198,
+  "lon": -96.6989,
+  "creation": "1999"
+ },
+ {
+  "wikidata": "QSAMPLE30",
+  "nom": "Retro Studios",
+  "ville": "Austin",
+  "pays": "États-Unis",
+  "lat": 30.2672,
+  "lon": -97.7431,
+  "creation": "1998"
+ },
+ {
+  "wikidata": "QSAMPLE31",
+  "nom": "Arkane Austin",
+  "ville": "Austin",
+  "pays": "États-Unis",
+  "lat": 30.2672,
+  "lon": -97.7431,
+  "creation": "2006"
+ },
+ {
+  "wikidata": "QSAMPLE32",
+  "nom": "Bethesda Game Studios",
+  "ville": "Washington",
+  "pays": "États-Unis",
+  "lat": 39.084,
+  "lon": -77.1528,
+  "creation": "2001"
+ },
+ {
+  "wikidata": "QSAMPLE33",
+  "nom": "Firaxis Games",
+  "ville": "Baltimore",
+  "pays": "États-Unis",
+  "lat": 39.2904,
+  "lon": -76.6122,
+  "creation": "1996"
+ },
+ {
+  "wikidata": "QSAMPLE34",
+  "nom": "Epic Games",
+  "ville": "Raleigh",
+  "pays": "États-Unis",
+  "lat": 35.7796,
+  "lon": -78.6382,
+  "creation": "1991"
+ },
+ {
+  "wikidata": "QSAMPLE35",
+  "nom": "Rockstar Games",
+  "ville": "New York",
+  "pays": "États-Unis",
+  "lat": 40.7128,
+  "lon": -74.006,
+  "creation": "1998"
+ },
+ {
+  "wikidata": "QSAMPLE36",
+  "nom": "Avalanche Studios NY",
+  "ville": "New York",
+  "pays": "États-Unis",
+  "lat": 40.7128,
+  "lon": -74.006,
+  "creation": "2003"
+ },
+ {
+  "wikidata": "QSAMPLE37",
+  "nom": "Bend Studio",
+  "ville": "Bend",
+  "pays": "États-Unis",
+  "lat": 44.0582,
+  "lon": -121.3153,
+  "creation": "1993"
+ },
+ {
+  "wikidata": "QSAMPLE38",
+  "nom": "Monolith Productions",
+  "ville": "Seattle",
+  "pays": "États-Unis",
+  "lat": 47.674,
+  "lon": -122.1215,
+  "creation": "1994"
+ },
+ {
+  "wikidata": "QSAMPLE39",
+  "nom": "Ubisoft",
+  "ville": "Paris",
+  "pays": "France",
+  "lat": 48.8566,
+  "lon": 2.3522,
+  "creation": "1986"
+ },
+ {
+  "wikidata": "QSAMPLE40",
+  "nom": "Quantic Dream",
+  "ville": "Paris",
+  "pays": "France",
+  "lat": 48.8566,
+  "lon": 2.3522,
+  "creation": "1997"
+ },
+ {
+  "wikidata": "QSAMPLE41",
+  "nom": "Arkane Lyon",
+  "ville": "Lyon",
+  "pays": "France",
+  "lat": 45.764,
+  "lon": 4.8357,
+  "creation": "1999"
+ },
+ {
+  "wikidata": "QSAMPLE42",
+  "nom": "Dontnod Entertainment",
+  "ville": "Paris",
+  "pays": "France",
+  "lat": 48.8566,
+  "lon": 2.3522,
+  "creation": "2008"
+ },
+ {
+  "wikidata": "QSAMPLE43",
+  "nom": "Asobo Studio",
+  "ville": "Bordeaux",
+  "pays": "France",
+  "lat": 44.8378,
+  "lon": -0.5792,
+  "creation": "2002"
+ },
+ {
+  "wikidata": "QSAMPLE44",
+  "nom": "Sloclap",
+  "ville": "Paris",
+  "pays": "France",
+  "lat": 48.8566,
+  "lon": 2.3522,
+  "creation": "2015"
+ },
+ {
+  "wikidata": "QSAMPLE45",
+  "nom": "Focus Entertainment",
+  "ville": "Paris",
+  "pays": "France",
+  "lat": 48.8566,
+  "lon": 2.3522,
+  "creation": "1996"
+ },
+ {
+  "wikidata": "QSAMPLE46",
+  "nom": "Rockstar North",
+  "ville": "Édimbourg",
+  "pays": "Royaume-Uni",
+  "lat": 55.9533,
+  "lon": -3.1883,
+  "creation": "1987"
+ },
+ {
+  "wikidata": "QSAMPLE47",
+  "nom": "Rare",
+  "ville": "Twycross",
+  "pays": "Royaume-Uni",
+  "lat": 52.639,
+  "lon": -1.492,
+  "creation": "1985"
+ },
+ {
+  "wikidata": "QSAMPLE48",
+  "nom": "Creative Assembly",
+  "ville": "Horsham",
+  "pays": "Royaume-Uni",
+  "lat": 51.0629,
+  "lon": -0.3259,
+  "creation": "1987"
+ },
+ {
+  "wikidata": "QSAMPLE49",
+  "nom": "Codemasters",
+  "ville": "Southam",
+  "pays": "Royaume-Uni",
+  "lat": 52.252,
+  "lon": -1.386,
+  "creation": "1986"
+ },
+ {
+  "wikidata": "QSAMPLE50",
+  "nom": "Rocksteady Studios",
+  "ville": "Londres",
+  "pays": "Royaume-Uni",
+  "lat": 51.5074,
+  "lon": -0.1278,
+  "creation": "2004"
+ },
+ {
+  "wikidata": "QSAMPLE51",
+  "nom": "Media Molecule",
+  "ville": "Guildford",
+  "pays": "Royaume-Uni",
+  "lat": 51.2362,
+  "lon": -0.5704,
+  "creation": "2006"
+ },
+ {
+  "wikidata": "QSAMPLE52",
+  "nom": "Hello Games",
+  "ville": "Guildford",
+  "pays": "Royaume-Uni",
+  "lat": 51.2362,
+  "lon": -0.5704,
+  "creation": "2008"
+ },
+ {
+  "wikidata": "QSAMPLE53",
+  "nom": "Playground Games",
+  "ville": "Leamington Spa",
+  "pays": "Royaume-Uni",
+  "lat": 52.292,
+  "lon": -1.5358,
+  "creation": "2010"
+ },
+ {
+  "wikidata": "QSAMPLE54",
+  "nom": "Sports Interactive",
+  "ville": "Londres",
+  "pays": "Royaume-Uni",
+  "lat": 51.5074,
+  "lon": -0.1278,
+  "creation": "1994"
+ },
+ {
+  "wikidata": "QSAMPLE55",
+  "nom": "Ninja Theory",
+  "ville": "Cambridge",
+  "pays": "Royaume-Uni",
+  "lat": 52.2053,
+  "lon": 0.1218,
+  "creation": "2000"
+ },
+ {
+  "wikidata": "QSAMPLE56",
+  "nom": "CD Projekt Red",
+  "ville": "Varsovie",
+  "pays": "Pologne",
+  "lat": 52.2297,
+  "lon": 21.0122,
+  "creation": "2002"
+ },
+ {
+  "wikidata": "QSAMPLE57",
+  "nom": "Techland",
+  "ville": "Wrocław",
+  "pays": "Pologne",
+  "lat": 51.1079,
+  "lon": 17.0385,
+  "creation": "1991"
+ },
+ {
+  "wikidata": "QSAMPLE58",
+  "nom": "11 bit studios",
+  "ville": "Varsovie",
+  "pays": "Pologne",
+  "lat": 52.2297,
+  "lon": 21.0122,
+  "creation": "2010"
+ },
+ {
+  "wikidata": "QSAMPLE59",
+  "nom": "People Can Fly",
+  "ville": "Varsovie",
+  "pays": "Pologne",
+  "lat": 52.2297,
+  "lon": 21.0122,
+  "creation": "2002"
+ },
+ {
+  "wikidata": "QSAMPLE60",
+  "nom": "Crytek",
+  "ville": "Francfort",
+  "pays": "Allemagne",
+  "lat": 50.1109,
+  "lon": 8.6821,
+  "creation": "1999"
+ },
+ {
+  "wikidata": "QSAMPLE61",
+  "nom": "Yager Development",
+  "ville": "Berlin",
+  "pays": "Allemagne",
+  "lat": 52.52,
+  "lon": 13.405,
+  "creation": "1999"
+ },
+ {
+  "wikidata": "QSAMPLE62",
+  "nom": "Daedalic Entertainment",
+  "ville": "Hambourg",
+  "pays": "Allemagne",
+  "lat": 53.5511,
+  "lon": 9.9937,
+  "creation": "2007"
+ },
+ {
+  "wikidata": "QSAMPLE63",
+  "nom": "Mojang Studios",
+  "ville": "Stockholm",
+  "pays": "Suède",
+  "lat": 59.3293,
+  "lon": 18.0686,
+  "creation": "2009"
+ },
+ {
+  "wikidata": "QSAMPLE64",
+  "nom": "DICE",
+  "ville": "Stockholm",
+  "pays": "Suède",
+  "lat": 59.3293,
+  "lon": 18.0686,
+  "creation": "1992"
+ },
+ {
+  "wikidata": "QSAMPLE65",
+  "nom": "Avalanche Studios",
+  "ville": "Stockholm",
+  "pays": "Suède",
+  "lat": 59.3293,
+  "lon": 18.0686,
+  "creation": "2003"
+ },
+ {
+  "wikidata": "QSAMPLE66",
+  "nom": "Paradox Interactive",
+  "ville": "Stockholm",
+  "pays": "Suède",
+  "lat": 59.3293,
+  "lon": 18.0686,
+  "creation": "1999"
+ },
+ {
+  "wikidata": "QSAMPLE67",
+  "nom": "Embark Studios",
+  "ville": "Stockholm",
+  "pays": "Suède",
+  "lat": 59.3293,
+  "lon": 18.0686,
+  "creation": "2018"
+ },
+ {
+  "wikidata": "QSAMPLE68",
+  "nom": "MachineGames",
+  "ville": "Uppsala",
+  "pays": "Suède",
+  "lat": 59.8586,
+  "lon": 17.6389,
+  "creation": "2009"
+ },
+ {
+  "wikidata": "QSAMPLE69",
+  "nom": "Coffee Stain Studios",
+  "ville": "Skövde",
+  "pays": "Suède",
+  "lat": 58.3912,
+  "lon": 13.8451,
+  "creation": "2010"
+ },
+ {
+  "wikidata": "QSAMPLE70",
+  "nom": "Remedy Entertainment",
+  "ville": "Helsinki",
+  "pays": "Finlande",
+  "lat": 60.1699,
+  "lon": 24.9384,
+  "creation": "1995"
+ },
+ {
+  "wikidata": "QSAMPLE71",
+  "nom": "Supercell",
+  "ville": "Helsinki",
+  "pays": "Finlande",
+  "lat": 60.1699,
+  "lon": 24.9384,
+  "creation": "2010"
+ },
+ {
+  "wikidata": "QSAMPLE72",
+  "nom": "Rovio",
+  "ville": "Helsinki",
+  "pays": "Finlande",
+  "lat": 60.1699,
+  "lon": 24.9384,
+  "creation": "2003"
+ },
+ {
+  "wikidata": "QSAMPLE73",
+  "nom": "Housemarque",
+  "ville": "Helsinki",
+  "pays": "Finlande",
+  "lat": 60.1699,
+  "lon": 24.9384,
+  "creation": "1995"
+ },
+ {
+  "wikidata": "QSAMPLE74",
+  "nom": "Colossal Order",
+  "ville": "Tampere",
+  "pays": "Finlande",
+  "lat": 61.4978,
+  "lon": 23.761,
+  "creation": "2009"
+ },
+ {
+  "wikidata": "QSAMPLE75",
+  "nom": "Guerrilla Games",
+  "ville": "Amsterdam",
+  "pays": "Pays-Bas",
+  "lat": 52.3676,
+  "lon": 4.9041,
+  "creation": "2000"
+ },
+ {
+  "wikidata": "QSAMPLE76",
+  "nom": "Larian Studios",
+  "ville": "Gand",
+  "pays": "Belgique",
+  "lat": 51.0543,
+  "lon": 3.7174,
+  "creation": "1996"
+ },
+ {
+  "wikidata": "QSAMPLE77",
+  "nom": "IO Interactive",
+  "ville": "Copenhague",
+  "pays": "Danemark",
+  "lat": 55.6761,
+  "lon": 12.5683,
+  "creation": "1998"
+ },
+ {
+  "wikidata": "QSAMPLE78",
+  "nom": "Playdead",
+  "ville": "Copenhague",
+  "pays": "Danemark",
+  "lat": 55.6761,
+  "lon": 12.5683,
+  "creation": "2006"
+ },
+ {
+  "wikidata": "QSAMPLE79",
+  "nom": "GSC Game World",
+  "ville": "Kiev",
+  "pays": "Ukraine",
+  "lat": 50.4501,
+  "lon": 30.5234,
+  "creation": "1995"
+ },
+ {
+  "wikidata": "QSAMPLE80",
+  "nom": "4A Games",
+  "ville": "Kiev",
+  "pays": "Ukraine",
+  "lat": 50.4501,
+  "lon": 30.5234,
+  "creation": "2006"
+ },
+ {
+  "wikidata": "QSAMPLE81",
+  "nom": "Nordeus",
+  "ville": "Belgrade",
+  "pays": "Serbie",
+  "lat": 44.7866,
+  "lon": 20.4489,
+  "creation": "2010"
+ },
+ {
+  "wikidata": "QSAMPLE82",
+  "nom": "CI Games",
+  "ville": "Varsovie",
+  "pays": "Pologne",
+  "lat": 52.2297,
+  "lon": 21.0122,
+  "creation": "2002"
+ },
+ {
+  "wikidata": "QSAMPLE83",
+  "nom": "Mundfish",
+  "ville": "Limassol",
+  "pays": "Chypre",
+  "lat": 34.7071,
+  "lon": 33.0226,
+  "creation": "2017"
+ },
+ {
+  "wikidata": "QSAMPLE84",
+  "nom": "Nintendo",
+  "ville": "Kyoto",
+  "pays": "Japon",
+  "lat": 35.0116,
+  "lon": 135.7681,
+  "creation": "1889"
+ },
+ {
+  "wikidata": "QSAMPLE85",
+  "nom": "Game Freak",
+  "ville": "Tokyo",
+  "pays": "Japon",
+  "lat": 35.6762,
+  "lon": 139.6503,
+  "creation": "1989"
+ },
+ {
+  "wikidata": "QSAMPLE86",
+  "nom": "FromSoftware",
+  "ville": "Tokyo",
+  "pays": "Japon",
+  "lat": 35.6762,
+  "lon": 139.6503,
+  "creation": "1986"
+ },
+ {
+  "wikidata": "QSAMPLE87",
+  "nom": "Square Enix",
+  "ville": "Tokyo",
+  "pays": "Japon",
+  "lat": 35.6762,
+  "lon": 139.6503,
+  "creation": "1986"
+ },
+ {
+  "wikidata": "QSAMPLE88",
+  "nom": "Bandai Namco Studios",
+  "ville": "Tokyo",
+  "pays": "Japon",
+  "lat": 35.6762,
+  "lon": 139.6503,
+  "creation": "2012"
+ },
+ {
+  "wikidata": "QSAMPLE89",
+  "nom": "Sega",
+  "ville": "Tokyo",
+  "pays": "Japon",
+  "lat": 35.6762,
+  "lon": 139.6503,
+  "creation": "1960"
+ },
+ {
+  "wikidata": "QSAMPLE90",
+  "nom": "Atlus",
+  "ville": "Tokyo",
+  "pays": "Japon",
+  "lat": 35.6762,
+  "lon": 139.6503,
+  "creation": "1986"
+ },
+ {
+  "wikidata": "QSAMPLE91",
+  "nom": "Koei Tecmo",
+  "ville": "Yokohama",
+  "pays": "Japon",
+  "lat": 35.4437,
+  "lon": 139.638,
+  "creation": "1978"
+ },
+ {
+  "wikidata": "QSAMPLE92",
+  "nom": "Capcom",
+  "ville": "Osaka",
+  "pays": "Japon",
+  "lat": 34.6937,
+  "lon": 135.5023,
+  "creation": "1979"
+ },
+ {
+  "wikidata": "QSAMPLE93",
+  "nom": "PlatinumGames",
+  "ville": "Osaka",
+  "pays": "Japon",
+  "lat": 34.6937,
+  "lon": 135.5023,
+  "creation": "2007"
+ },
+ {
+  "wikidata": "QSAMPLE94",
+  "nom": "Konami",
+  "ville": "Tokyo",
+  "pays": "Japon",
+  "lat": 35.6762,
+  "lon": 139.6503,
+  "creation": "1969"
+ },
+ {
+  "wikidata": "QSAMPLE95",
+  "nom": "Level-5",
+  "ville": "Fukuoka",
+  "pays": "Japon",
+  "lat": 33.5904,
+  "lon": 130.4017,
+  "creation": "1998"
+ },
+ {
+  "wikidata": "QSAMPLE96",
+  "nom": "Intelligent Systems",
+  "ville": "Kyoto",
+  "pays": "Japon",
+  "lat": 35.0116,
+  "lon": 135.7681,
+  "creation": "1986"
+ },
+ {
+  "wikidata": "QSAMPLE97",
+  "nom": "Nexon",
+  "ville": "Séoul",
+  "pays": "Corée du Sud",
+  "lat": 37.5665,
+  "lon": 126.978,
+  "creation": "1994"
+ },
+ {
+  "wikidata": "QSAMPLE98",
+  "nom": "NCSoft",
+  "ville": "Séoul",
+  "pays": "Corée du Sud",
+  "lat": 37.5665,
+  "lon": 126.978,
+  "creation": "1997"
+ },
+ {
+  "wikidata": "QSAMPLE99",
+  "nom": "Krafton",
+  "ville": "Séoul",
+  "pays": "Corée du Sud",
+  "lat": 37.5665,
+  "lon": 126.978,
+  "creation": "2007"
+ },
+ {
+  "wikidata": "QSAMPLE100",
+  "nom": "Pearl Abyss",
+  "ville": "Séoul",
+  "pays": "Corée du Sud",
+  "lat": 37.5665,
+  "lon": 126.978,
+  "creation": "2010"
+ },
+ {
+  "wikidata": "QSAMPLE101",
+  "nom": "Smilegate",
+  "ville": "Séoul",
+  "pays": "Corée du Sud",
+  "lat": 37.5665,
+  "lon": 126.978,
+  "creation": "2002"
+ },
+ {
+  "wikidata": "QSAMPLE102",
+  "nom": "Shift Up",
+  "ville": "Séoul",
+  "pays": "Corée du Sud",
+  "lat": 37.5665,
+  "lon": 126.978,
+  "creation": "2013"
+ },
+ {
+  "wikidata": "QSAMPLE103",
+  "nom": "miHoYo",
+  "ville": "Shanghai",
+  "pays": "Chine",
+  "lat": 31.2304,
+  "lon": 121.4737,
+  "creation": "2012"
+ },
+ {
+  "wikidata": "QSAMPLE104",
+  "nom": "Tencent Games",
+  "ville": "Shenzhen",
+  "pays": "Chine",
+  "lat": 22.5431,
+  "lon": 114.0579,
+  "creation": "2003"
+ },
+ {
+  "wikidata": "QSAMPLE105",
+  "nom": "NetEase Games",
+  "ville": "Hangzhou",
+  "pays": "Chine",
+  "lat": 30.2741,
+  "lon": 120.1551,
+  "creation": "2001"
+ },
+ {
+  "wikidata": "QSAMPLE106",
+  "nom": "Game Science",
+  "ville": "Hangzhou",
+  "pays": "Chine",
+  "lat": 30.2741,
+  "lon": 120.1551,
+  "creation": "2014"
+ },
+ {
+  "wikidata": "QSAMPLE107",
+  "nom": "Hoyoverse Singapore",
+  "ville": "Singapour",
+  "pays": "Singapour",
+  "lat": 1.3521,
+  "lon": 103.8198,
+  "creation": "2020"
+ },
+ {
+  "wikidata": "QSAMPLE108",
+  "nom": "Team Cherry",
+  "ville": "Adélaïde",
+  "pays": "Australie",
+  "lat": -34.9285,
+  "lon": 138.6007,
+  "creation": "2014"
+ },
+ {
+  "wikidata": "QSAMPLE109",
+  "nom": "Hipster Whale",
+  "ville": "Melbourne",
+  "pays": "Australie",
+  "lat": -37.8136,
+  "lon": 144.9631,
+  "creation": "2014"
+ },
+ {
+  "wikidata": "QSAMPLE110",
+  "nom": "Big Ant Studios",
+  "ville": "Melbourne",
+  "pays": "Australie",
+  "lat": -37.8136,
+  "lon": 144.9631,
+  "creation": "2001"
+ },
+ {
+  "wikidata": "QSAMPLE111",
+  "nom": "Grinding Gear Games",
+  "ville": "Auckland",
+  "pays": "Nouvelle-Zélande",
+  "lat": -36.8485,
+  "lon": 174.7633,
+  "creation": "2006"
+ },
+ {
+  "wikidata": "QSAMPLE112",
+  "nom": "RocketWerkz",
+  "ville": "Auckland",
+  "pays": "Nouvelle-Zélande",
+  "lat": -36.8485,
+  "lon": 174.7633,
+  "creation": "2014"
+ },
+ {
+  "wikidata": "QSAMPLE113",
+  "nom": "Wildlife Studios",
+  "ville": "São Paulo",
+  "pays": "Brésil",
+  "lat": -23.5505,
+  "lon": -46.6333,
+  "creation": "2011"
+ },
+ {
+  "wikidata": "QSAMPLE114",
+  "nom": "Behold Studios",
+  "ville": "Brasilia",
+  "pays": "Brésil",
+  "lat": -15.8267,
+  "lon": -47.9218,
+  "creation": "2009"
+ },
+ {
+  "wikidata": "QSAMPLE115",
+  "nom": "Lion Castle",
+  "ville": "Le Cap",
+  "pays": "Afrique du Sud",
+  "lat": -33.9249,
+  "lon": 18.4241,
+  "creation": "2016"
+ },
+ {
+  "wikidata": "QSAMPLE116",
+  "nom": "Nuke Nine",
+  "ville": "Ho Chi Minh-Ville",
+  "pays": "Viêt Nam",
+  "lat": 10.8231,
+  "lon": 106.6297,
+  "creation": "2017"
+ },
+ {
+  "wikidata": "QSAMPLE117",
+  "nom": "Garena",
+  "ville": "Singapour",
+  "pays": "Singapour",
+  "lat": 1.3521,
+  "lon": 103.8198,
+  "creation": "2009"
+ }
+]
